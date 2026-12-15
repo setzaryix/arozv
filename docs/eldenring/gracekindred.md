@@ -1,7 +1,5 @@
 # Grace Kindred | ELDEN RING Accessibility Mod for Blind Players
 
-Grace Kindred. You'll understand the name of the mod when I release the open-world version.
-
 ## Important Notes
 
 This is a combat-focused public test. If you want to explore and experience ELDEN RING normally, please wait for the open-world build, which is planned for December.
@@ -22,8 +20,7 @@ Buy the game on [Steam](https://store.steampowered.com/app/1245620/ELDEN_RING/)
 
 ## Download, Installation, and Getting Started
 
-Download the mod and listen demonstration here: [Grace Kindred](https://drive.google.com/drive/folders/1KweHxt3Mw6tvYYqUzxgaEKIcoW3iZ8XY?usp=sharing)
-New audio demonstrations are coming soon.
+Download the mod and listen demonstration here: [Grace Kindred](https://direct-link.net/11329134/Z4iSmvMAkxTV)
 
 After downloading Grace Kindred, extract the archive anywhere you like.
 

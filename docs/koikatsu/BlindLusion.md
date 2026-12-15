@@ -34,9 +34,9 @@ Install these before BlindLusion.KK:
 
 `Tolk.dll` and `nvdaControllerClient64.dll` are included in this archive. They belong in the **Koikatsu Party game root**, next to the game executable.
 
-## Installation
+## Download And Installation
 
-* Download the mod here: [BlindLusion KK](https://drive.google.com/drive/folders/1RCDqXn6liicToyHcL5NtD3p0V0GCe0E0?usp=drive_link)
+* Download the mod here: [BlindLusion KK](https://link-hub.net/11329134/qQYQadDGq4tD)
 
 Download "Mod Only" if you update from previous version.
 

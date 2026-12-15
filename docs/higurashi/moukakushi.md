@@ -30,7 +30,7 @@ Buy the game on [Steam](https://store.steampowered.com/app/310360/Higurashi_When
 
 ## Download And Installation
 
-Download at: [Moukakushi](https://drive.google.com/drive/folders/1FfuDbdrqtIo1E8PmBTZt80e2rScM2kuJ?usp=sharing)
+Download at: [Moukakushi](https://link-hub.net/11329134/cIDK08666zIx)
 
 > **Note:** Download for Episode 1 - 8, Rei and Plus separately. Since the game treat them differently. However, all function are the same.
 

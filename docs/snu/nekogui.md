@@ -17,7 +17,7 @@ Buy this game on [GOG](https://www.gog.com/en/game/the_song_of_saya_directors_cu
 
 ## Download And Install
 
-Download at: [Nekogui Project](https://drive.google.com/drive/folders/1ZO8Sz9uNVuahhSDGBzxQ43imRWW-x_Ro?usp=sharing)
+Download at: [Nekogui Project](https://link-hub.net/11329134/de2g8FTov5KU)
 
 Installation is simple. The same as my previous mods, extract downloaded ZIP, and drop it in the game folder.
 And run the game from "Nekogui Launcher.exe".
@@ -27,13 +27,6 @@ And run the game from "Nekogui Launcher.exe".
 - Reads dialogue and supported interface text aloud through Prism.
 - Announces supported choices and lets you navigate menus with the keyboard.
 - Includes a launcher with mod-language selection (English and Japanese).
-
-## Known limitations
-
-- The Load menu works, but its navigation and presentation are still rough.
-- During gameplay, selecting an exact save slot to load is not yet fully supported.
-- Choice dialogue near the end of the game has not been fully verified.
-- The game is not fully tested, and sometimes random crash may occered. Please be careful, and save more often.
 
 ## Keyboard controls
 

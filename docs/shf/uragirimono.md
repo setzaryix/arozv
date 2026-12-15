@@ -16,7 +16,6 @@ The game combines exploration, puzzle solving, melee combat, psychological horro
 
 Download the mod here: [Uragirimono Project](https://www.nexusmods.com/silenthillf/mods/308)
 
-
 1. Download the mod zip.
 
 2. Open your SILENT HILL f installation directory.
