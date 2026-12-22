@@ -1,7 +1,5 @@
 # Le Grimoire Bavard | Atelier Sophie The Alchemist of the Mysterious Book DX Accessibility Mod
 
-An accessibility mod for Atelier Sophie: The Alchemist of the Mysterious Book DX, designed to make the game playable for blind and visually impaired players.
-
 The name **Le Grimoire Bavard** is French for "The Chatty Grimoire," a reference to Plachta, the mysterious talking book who accompanies Sophie throughout her journey.
 
 ## About the Game
@@ -10,7 +8,7 @@ Atelier Sophie is a turn-based Japanese role-playing game that follows Sophie, a
 
 The game combines exploration, material gathering, alchemy, turn-based combat, and character-driven storytelling. Its relaxed pace, flexible progression, and deep crafting system make it an enjoyable choice for players who like experimenting, exploring, and developing their characters at their own pace.
 
-Buy game on [Steam](https://store.steampowered.com/app/1502970/Atelier_Sophie_The_Alchemist_of_the_Mysterious_Book_DX/)
+Buy the game on [Steam](https://store.steampowered.com/app/1502970/Atelier_Sophie_The_Alchemist_of_the_Mysterious_Book_DX/)
 
 ## Features
 
