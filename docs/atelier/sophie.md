@@ -29,6 +29,8 @@ Buy the game on [Steam](https://store.steampowered.com/app/1502970/Atelier_Sophi
 2. Extract the ZIP directly into the game folder containing `Atelier_Sophie_DX.exe`.
 3. Launch the game as usual.
 
+---
+
 ## Keyboard
 
 * **Open mod settings:** `F1`
@@ -52,17 +54,16 @@ Buy the game on [Steam](https://store.steampowered.com/app/1502970/Atelier_Sophi
 * **Read the synthesis board overview:** `Ctrl+F4`
 * **Read the current and projected synthesis results:** `Ctrl+F5`
 
-### ปุ่มควบคุมการเล่นพื้นฐานบน Keyboard (Gameplay Mapping)
+### Basic Keyboard Controls (Gameplay Mapping)
 
-* **เคลื่อนที่:** `WASD`
-* **วิ่ง (Sprint):** `Left Shift`
-* **แทน D-pad:** ปุ่มลูกศร (Arrows)
-* **ยืนยัน / โต้ตอบ (Confirm / Interact):** `Enter/F`
-* **ย้อนกลับ (Go back):** `Backspace/Esc`
-* **หยุดเกมชั่วคราวในฉากสำรวจ (Pause in the field):** `Esc`
-* **แทน LB / RB:** `Q / E`
-* **แทน X:** `Space`
-* **แทน Y / Start / View:** `Y / P / V`
+* **Movement:** `WASD`
+* **Sprint:** `Left Shift`
+* **Replace D-pad:** Arrow keys
+* **Confirm / Interact:** `Enter/F`
+* *Back:** `Backspace/Esc`
+* **Pause the game in the exploration scene (Pause in the field):** `Esc`
+* **Replace LB / RB:** `Q / E`
+* **Replace X:** `Space bar`
 
 ---
 
