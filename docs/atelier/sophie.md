@@ -36,10 +36,10 @@ Buy the game on [Steam](https://store.steampowered.com/app/1502970/Atelier_Sophi
 * **Open mod settings:** `F1`
 * **Move through mod settings:** `Up/Down`
 * **Adjust mod settings:** `Left/Right`
-* **Select or go back:** `Enter/F` หรือ `Backspace/Esc`
+* **Select or go back:** `Enter/F` or `Backspace/Esc`
 * **Browse field targets:** `Page Up/Down`
 * **Browse field categories:** `Shift + Page Up/Down`
-* **Repeat field target:** แตะ `Tab` หรือ `Home`
+* **Repeat field target:** Tap `Tab` or `Home`
 * **Toggle tracking sound in the field:** `R`
 * **Read Sophie's status:** `H`
 * **Read current money:** `G`
@@ -72,10 +72,10 @@ Buy the game on [Steam](https://store.steampowered.com/app/1502970/Atelier_Sophi
 * **Open mod settings:** `LT/L2 + Start/Options`
 * **Move through mod settings:** `D-pad Up/Down`
 * **Adjust mod settings:** `D-pad Left/Right`
-* **Select or go back:** `Confirm` หรือ `Cancel`
+* **Select or go back:** `Confirm` or `Cancel`
 * **Browse field targets:** `Right Stick Up/Down`
 * **Browse field categories:** `Right Stick Left/Right`
-* **Repeat field target:** แตะ `LT/L2`
+* **Repeat field target:** Tap `LT/L2`
 * **Toggle tracking sound in the field:** `R3`
 * **Read Sophie's status:** `LT/L2 + D-pad Up`
 * **Read current money:** `LT/L2 + D-pad Down`
@@ -89,6 +89,8 @@ Buy the game on [Steam](https://store.steampowered.com/app/1502970/Atelier_Sophi
 * **Inspect the synthesis row and column:** `LT/L2 + D-pad Left`
 * **Read the synthesis board overview:** `LT/L2 + R3`
 * **Read the current and projected synthesis results:** `LT/L2 + D-pad Down`
+
+---
 
 ## 🤝 Contact And Support
 
