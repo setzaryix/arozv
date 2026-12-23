@@ -29,6 +29,66 @@ Buy the game on [Steam](https://store.steampowered.com/app/1502970/Atelier_Sophi
 2. Extract the ZIP directly into the game folder containing `Atelier_Sophie_DX.exe`.
 3. Launch the game as usual.
 
+## Keyboard
+
+* **Open mod settings:** `F1`
+* **Move through mod settings:** `Up/Down`
+* **Adjust mod settings:** `Left/Right`
+* **Select or go back:** `Enter/F` หรือ `Backspace/Esc`
+* **Browse field targets:** `Page Up/Down`
+* **Browse field categories:** `Shift + Page Up/Down`
+* **Repeat field target:** แตะ `Tab` หรือ `Home`
+* **Toggle tracking sound in the field:** `R`
+* **Read Sophie's status:** `H`
+* **Read current money:** `G`
+* **Read time:** `T`
+* **Read date:** `Shift + T`
+* **Browse enemies in the combat scanner:** `Page Up/Down`
+* **Browse allies in the combat scanner:** `Shift + Page Up/Down`
+* **Read the projected synthesis footprint:** `R`
+* **Inspect the focused synthesis cell:** `Ctrl+F1`
+* **Inspect the held synthesis ingredient and its preview:** `Ctrl+F2`
+* **Inspect the synthesis row and column:** `Ctrl+F3`
+* **Read the synthesis board overview:** `Ctrl+F4`
+* **Read the current and projected synthesis results:** `Ctrl+F5`
+
+### ปุ่มควบคุมการเล่นพื้นฐานบน Keyboard (Gameplay Mapping)
+
+* **เคลื่อนที่:** `WASD`
+* **วิ่ง (Sprint):** `Left Shift`
+* **แทน D-pad:** ปุ่มลูกศร (Arrows)
+* **ยืนยัน / โต้ตอบ (Confirm / Interact):** `Enter/F`
+* **ย้อนกลับ (Go back):** `Backspace/Esc`
+* **หยุดเกมชั่วคราวในฉากสำรวจ (Pause in the field):** `Esc`
+* **แทน LB / RB:** `Q / E`
+* **แทน X:** `Space`
+* **แทน Y / Start / View:** `Y / P / V`
+
+---
+
+## Controller
+
+* **Open mod settings:** `LT/L2 + Start/Options`
+* **Move through mod settings:** `D-pad Up/Down`
+* **Adjust mod settings:** `D-pad Left/Right`
+* **Select or go back:** `Confirm` หรือ `Cancel`
+* **Browse field targets:** `Right Stick Up/Down`
+* **Browse field categories:** `Right Stick Left/Right`
+* **Repeat field target:** แตะ `LT/L2`
+* **Toggle tracking sound in the field:** `R3`
+* **Read Sophie's status:** `LT/L2 + D-pad Up`
+* **Read current money:** `LT/L2 + D-pad Down`
+* **Read time:** `LT/L2 + D-pad Right`
+* **Read date:** `LT/L2 + D-pad Left`
+* **Browse enemies in the combat scanner:** `Right Stick Left/Right`
+* **Browse allies in the combat scanner:** `Right Stick Up/Down`
+* **Read the projected synthesis footprint:** `R3`
+* **Inspect the focused synthesis cell:** `LT/L2 + D-pad Up`
+* **Inspect the held synthesis ingredient and its preview:** `LT/L2 + D-pad Right`
+* **Inspect the synthesis row and column:** `LT/L2 + D-pad Left`
+* **Read the synthesis board overview:** `LT/L2 + R3`
+* **Read the current and projected synthesis results:** `LT/L2 + D-pad Down`
+
 ## 🤝 Contact And Support
 
 * 💬 **Discord:** [Autonomous Republic of Zero-Vis](https://discord.gg/4xGg4gGW9a)
