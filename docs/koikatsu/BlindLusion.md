@@ -36,6 +36,8 @@ Install these before BlindLusion.KK:
 
 ## Download And Installation
 
+> To download, choose watch ads and continue. After 3 ads, you'll send to download page. No need to do any subscription, I even bite you if you did. This is a free mod.
+
 * Download the mod here: [BlindLusion KK](https://link-hub.net/11329134/qQYQadDGq4tD)
 
 Download "Mod Only" if you update from previous version.

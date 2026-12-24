@@ -25,6 +25,8 @@ Buy the game on [Steam](https://store.steampowered.com/app/1502970/Atelier_Sophi
 
 ## Download and Installation
 
+> To download, choose watch ads and continue. After 3 ads, you'll send to download page. No need to do any subscription, I even bite you if you did. This is a free mod.
+
 1. [Download](https://direct-link.net/11329134/rfwrGB88KJTW) the latest version of Le Grimoire Bavard.
 2. Extract the ZIP directly into the game folder containing `Atelier_Sophie_DX.exe`.
 3. Launch the game as usual.

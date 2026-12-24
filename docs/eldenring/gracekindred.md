@@ -20,6 +20,8 @@ Buy the game on [Steam](https://store.steampowered.com/app/1245620/ELDEN_RING/)
 
 ## Download, Installation, and Getting Started
 
+> To download, choose watch ads and continue. After 3 ads, you'll send to download page. No need to do any subscription, I even bite you if you did. This is a free mod.
+
 Download the mod and listen demonstration here: [Grace Kindred](https://direct-link.net/11329134/Z4iSmvMAkxTV)
 
 After downloading Grace Kindred, extract the archive anywhere you like.

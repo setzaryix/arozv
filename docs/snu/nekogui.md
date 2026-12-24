@@ -17,6 +17,8 @@ Buy this game on [GOG](https://www.gog.com/en/game/the_song_of_saya_directors_cu
 
 ## Download And Install
 
+> To download, choose watch ads and continue. After 3 ads, you'll send to download page. No need to do any subscription, I even bite you if you did. This is a free mod.
+
 Download at: [Nekogui Project](https://link-hub.net/11329134/de2g8FTov5KU)
 
 Installation is simple. The same as my previous mods, extract downloaded ZIP, and drop it in the game folder.

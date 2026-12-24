@@ -30,6 +30,8 @@ Buy the game on [Steam](https://store.steampowered.com/app/310360/Higurashi_When
 
 ## Download And Installation
 
+> To download, choose watch ads and continue. After 3 ads, you'll send to download page. No need to do any subscription, I even bite you if you did. This is a free mod.
+
 Download at: [Moukakushi](https://link-hub.net/11329134/cIDK08666zIx)
 
 > **Note:** Download for Episode 1 - 8, Rei and Plus separately. Since the game treat them differently. However, all function are the same.
